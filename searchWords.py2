@@ -1,0 +1,14 @@
+import sys
+searchWords = set()
+try:
+	fileWords = open('narc.txt')
+	for line in fileWords:
+		searchWords.add(line.strip())
+except:
+	print("file handling error")
+	sys.exit()
+print(searchWords)
+if ('kryptonite' in searchWords):
+	print("Word Found!!!")
+else:
+	print("Word NOT Found")
